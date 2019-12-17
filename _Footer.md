@@ -1,1 +1,0 @@
-Programmer, usually makes innovative stuff out of java. Minecraft modder, working on web designs.
